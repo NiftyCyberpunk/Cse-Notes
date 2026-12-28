@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "b28cae0e8d98a03b",
+    "type": "split",
+    "children": [
+      {
+        "id": "7c2860add1f0f13d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3c2e9bc55b5b5c68",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bc46f9eb63c17f4d",
+    "type": "split",
+    "children": [
+      {
+        "id": "fee465d8d6b0725c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c6e615700d4d84e7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "521ac6fa601c4678",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6f758537bf2f4553",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a573c1873d07125a",
+    "type": "split",
+    "children": [
+      {
+        "id": "034550fd3fe70ffc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3657358b2e77792e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "faebd20be9a4edbd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ef392fb784f1762c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cca852dab50b127b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "422255608a31f6d8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "CSE/DBMS/01 - Fundamentals/Introduction to DBMS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Introduction to DBMS"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "c6e615700d4d84e7",
+  "lastOpenFiles": [
+    "OS/12 - Advanced Operating System Concepts/03 - Linux Kernel Internals (Architecture, Processes, Memory & Scheduling).md",
+    "OS/12 - Advanced Operating System Concepts/02 - Virtualization, Hypervisors & Containers.md",
+    "OS/12 - Advanced Operating System Concepts/04 - System Performance Monitoring & eBPF Fundamentals.md",
+    "DBMS/10 - Database Architecture and Scaling/02 - Database Replication.md",
+    "DBMS/10 - Database Architecture and Scaling/01 - Database Architecture & Connection Management.md",
+    "DBMS/06 - Indexing and Data Structures/03 - Practical Index Design.md",
+    "DBMS/06 - Indexing and Data Structures/04 - Execution Plans & Performance Trade-offs.md",
+    "DBMS/06 - Indexing and Data Structures/02 - Index Data Structures.md",
+    "DBMS/06 - Indexing and Data Structures/01 - Index Fundamentals & Classification.md",
+    "OS/01 - Fundamentals/03 - OS Components, Kernel & Structures.md",
+    "OS/01 - Fundamentals/02 - Types of Operating Systems.md",
+    "OS/01 - Fundamentals/01 - Introduction, Goals & Evolution.md",
+    "OS/10 - IO Systems and Disk Management/01 - IO Hardware, Drivers & Data Transfer Modes.md",
+    "02 - Kernel I/O Subsystem (Buffering, Caching & Spooling).md",
+    "02 - Kernel I",
+    "OS/12 - Advanced Operating System Concepts/01 - Multiprocessor, NUMA & Distributed Systems.md",
+    "OS/11 - Protection and Security/03 - OS Threats, Malware & Security Mechanisms.md",
+    "OS/11 - Protection and Security/02 - Authentication, Authorization & Encryption Basics.md",
+    "OS/11 - Protection and Security/01 - Protection Models, Domains & Access Control.md",
+    "OS/09 - File Systems/04 - Inodes, File System Implementation & Journaling.md",
+    "OS/10 - IO Systems and Disk Management/04 - Disk Management & RAID Levels.md",
+    "OS/10 - IO Systems and Disk Management/03 - Disk Structure & Disk Scheduling Algorithms.md",
+    "OS/10 - IO Systems and Disk Management/02 - Kernel IO Subsystem (Buffering, Caching & Spooling).md",
+    "OS/09 - File Systems/03 - File Allocation Methods & Free Space Management.md",
+    "OS/09 - File Systems/02 - Directory Structures, Mounting, Sharing & Protection.md",
+    "OS/09 - File Systems/01 - File Concepts, Operations & Access Methods.md",
+    "OS/08 - Virtual Memory/04 - Copy-on-Write & Memory-Mapped Files.md",
+    "OS/12 - Advanced Operating System Concepts",
+    "OS/11 - Protection and Security",
+    "OS/10 - IO Systems and Disk Management",
+    "OS/09 - File Systems",
+    "OS/08 - Virtual Memory",
+    "OS/07 - Memory Management",
+    "OS/06 - Deadlocks",
+    "OS/04 - CPU Scheduling",
+    "OS/05 - Process Synchronization"
+  ]
+}
